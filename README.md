@@ -13,8 +13,6 @@ All files carry the prefix `rev1_`.
 | `data/reference/` | The 840 independent reference points (420 per basin): sampling design, strata, product classes and final labels |
 | `data/training/` | Training and tuning samples (79 features and labels) and the report of the exclusion buffer |
 | `code/` | Google Earth Engine and Python scripts of the experiment, numbered in the order they run; all settings in `config.py` |
-| `results/rev1_main/` | Result files of the main experiment (training labels from pixels where WorldCover and Esri agree) |
-| `results/rev1_wc_only/` | Result files of the comparison experiment (training labels from WorldCover only) |
 
 ## Reference data (`data/reference/`)
 
@@ -37,16 +35,6 @@ Facts about the label file as deposited: no point is flagged as rice (`rice_flag
 | `rev1_train_wc_only.csv`, `rev1_tune_wc_only.csv` | 7,000 / 1,541 | Training and tuning samples of the comparison experiment |
 
 Column descriptions are in `data/training/README.md`.
-
-## Result files (`results/rev1_main/`)
-
-| Folder | Content |
-|---|---|
-| `lock/` | Predictions of all models at the reference points and the hash file written before the reference labels were joined |
-| `params/` | Selected hyperparameters for every algorithm, feature scenario and training condition |
-| `predictions/` | Predictions at the reference points |
-| `tables/` | Accuracy summaries, class-wise accuracies, error matrices (counts and area proportions, per basin and combined), paired tests, cross-validation scores and tests |
-| `shap/` | SHAP importances per run, feature and class; group importances; stability measures; the explanation sample (994 samples) |
 
 ## Random seeds (`code/config.py`)
 
@@ -71,11 +59,3 @@ Column descriptions are in `data/training/README.md`.
 
 Software versions used for the reported results: Python 3.12.16, scikit-learn 1.9.1, XGBoost 3.4.1, LightGBM 4.7.0, CatBoost 1.2.10, NumPy 2.5.4, pandas 3.1.1, rasterio 1.5.2, SHAP 0.54.1.
 
-## Not included
-
-- Raw Google Earth Engine exports, feature rasters, fitted model files and classified maps of the full basins (file size).
-- Sentinel-2, Copernicus GLO-30, ESA WorldCover 2021 and Esri 2021 data, which are available from their providers.
-
-## Licence and citation
-
-To be completed by the authors.
