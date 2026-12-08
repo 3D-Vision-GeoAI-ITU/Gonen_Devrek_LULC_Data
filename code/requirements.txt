@@ -1,0 +1,13 @@
+# Minimum package versions
+earthengine-api>=1.7
+numpy>=2.0
+pandas>=2.2
+scipy>=1.13
+scikit-learn>=1.6
+xgboost>=3.0
+lightgbm>=4.5
+catboost>=1.2
+shap>=0.46
+pyproj>=3.6
+joblib>=1.4
+rasterio>=1.4      # only for the predict_subset scripts
